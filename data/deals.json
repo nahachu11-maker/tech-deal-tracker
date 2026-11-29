@@ -1,15 +1,33 @@
 {
  "meta": {
-  "last_updated": "2026-11-29T06:14:19.774421+00:00",
+  "last_updated": "2026-11-29T08:10:51.469211+00:00",
   "source": "manual seed · compiled from public reporting Jul 2026 · window Jul 2021 – Jul 2026",
   "schema_version": 1,
   "last_run_stats": {
-   "added": 0,
+   "added": 1,
    "updated": 0,
    "duplicates": 0
   }
  },
  "deals": [
+  {
+   "skip": false,
+   "d": "2026-11-29",
+   "type": "Private",
+   "name": "Palantir",
+   "v": 0.3,
+   "val": null,
+   "sector": "Defense Tech / AI",
+   "status": "Closed",
+   "note": "Palantir secured a $300M contract with Poland for its Maven Smart System, a military AI analytics platform. The deal underscores continued European government demand for US defense-tech software amid geopolitical pressures. CEO Alex Karp used the win to assert Palantir's indispensable position in the European defense-tech market.",
+   "advisors": [],
+   "review": true,
+   "source_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUldqekJCaXJ2TncySzNKZG8wUURTLTYzT1JVOFF2dGN2ZTlQbUxpVml2c1pPazBxSUhSRFJZR2dwRkJzQzBsXzd2dEJNYmM2Uldubm1JSVA1dkhPRXJiSXRneGYweWV0ckJwcnAzYUxCQWRPVGVPVmtqZ1hEYnR6eEtrTzZqZWZkVW90LVhUV3h0TnhHM1NJa1ZMeFdsV0s4cnhzZmkyVk5nWFEybE1qeGZVTjZCaVB2?oc=5",
+   "source_snippet": "Palantir CEO Alex Karp claims Europe has no alternative to Palantir following a $300M contract win with Poland for the Maven Smart System, signaling continued government defense-tech deal flow.",
+   "extracted_at": "2026-11-29T08:10:49.943033+00:00",
+   "verify_failed": true,
+   "verify_reason": "Deal value should be 0.3 (representing $300M in billions), not null; deal type should be 'Government Contract' not 'Private'; and the date 2026-11-29 is in the future and not supported by the source."
+  },
   {
    "skip": false,
    "d": "2026-11-26",
