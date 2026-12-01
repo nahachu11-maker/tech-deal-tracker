@@ -1,15 +1,33 @@
 {
  "meta": {
-  "last_updated": "2026-11-30T15:56:05.706919+00:00",
+  "last_updated": "2026-12-01T01:23:16.933145+00:00",
   "source": "manual seed · compiled from public reporting Jul 2026 · window Jul 2021 – Jul 2026",
   "schema_version": 1,
   "last_run_stats": {
-   "added": 0,
+   "added": 1,
    "updated": 0,
    "duplicates": 0
   }
  },
  "deals": [
+  {
+   "skip": false,
+   "d": "2026-11-30",
+   "type": "IPO",
+   "name": "Liftoff Mobile",
+   "v": null,
+   "val": null,
+   "sector": "Mobile Marketing / AdTech",
+   "status": "Filed",
+   "note": "Liftoff Mobile filed an S-1 registration statement with the SEC on 2026-11-30 under ticker LFTO, signaling its intent to go public. The company operates in mobile user acquisition and performance marketing (SIC 7374 – Computer Processing and Data Preparation). No offering size or valuation has been disclosed in this initial filing.",
+   "advisors": [],
+   "review": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1850351/000119312526480878",
+   "source_snippet": "",
+   "extracted_at": "2026-12-01T01:23:10.286114+00:00",
+   "verify_failed": true,
+   "verify_reason": "Source text is empty; cannot verify any facts about the Liftoff Mobile IPO record."
+  },
   {
    "skip": false,
    "d": "2026-11-29",
@@ -13803,16 +13821,6 @@
     "Morgan Stanley"
    ],
    "note": "Largest de-SPAC ever at ~$40B — Southeast Asia’s superapp chose the SPAC route over an IPO at the very top.",
-   "review": false
-  },
-  {
-   "d": "2021-12-01",
-   "type": "Follow-on",
-   "name": "Lucid — convertible notes",
-   "v": 1.75,
-   "sector": "EV / Mobility",
-   "status": "Closed",
-   "note": "~$1.75B converts due 2026 at peak EV enthusiasm. (Figures approximate.)",
    "review": false
   }
  ]
