@@ -1,12 +1,12 @@
 {
  "meta": {
-  "last_updated": "2026-12-05T06:38:47.994371+00:00",
+  "last_updated": "2026-12-05T12:23:12.536571+00:00",
   "source": "manual seed · compiled from public reporting Jul 2026 · window Jul 2021 – Jul 2026",
   "schema_version": 1,
   "last_run_stats": {
-   "added": 0,
+   "added": 1,
    "updated": 0,
-   "duplicates": 1
+   "duplicates": 5
   },
   "scrubbed": "fields"
  },
@@ -26,6 +26,24 @@
    "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ZZW5qZldhVDZpeE9zMEtTRnRLY1o1U2ZKejVCQzJTNm1qQTljR3M5ZHU0OVVYbnZ6NmRYYzFNQjhGTGtHMmZ6ZHZjLXUtV0pzdWc5WmFqZ2xrY0k0QXprcA?oc=5",
    "source_snippet": "Bloomberg reports Samsung Electronics is in final stages of acquiring US data-center cooling company Modex for approximately KRW 20 trillion (~$15B), a significant M&A move into AI infrastructure cooling.",
    "extracted_at": "2026-12-05T03:15:19.530018+00:00"
+  },
+  {
+   "skip": false,
+   "d": "2026-12-05",
+   "type": "M&A",
+   "name": "Samsung / Vertiv (rumored)",
+   "v": 13.7,
+   "val": null,
+   "sector": "Data Center Cooling",
+   "status": "Pending",
+   "note": "Korean media reports Samsung Electronics is in discussions to acquire a U.S. data center cooling company in a deal reportedly valued at ~20 trillion KRW (~$13.7B), which would be nearly twice the size of its 2016 Harman acquisition and Samsung's largest-ever M&A. The target's share price surged 64% on the report. No definitive agreement has been announced; the deal remains rumor/speculation at this stage.",
+   "advisors": [],
+   "review": true,
+   "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBQbEJIcUl3akFJSDVjcWN5QXJ1ZWd4YXdIT2xpRENNSXdpb0FQLVRmaV90eEpDVmMxSWxNR2ZELWlURWRWUlZTZGVSejdhc0RiZU1jcUNOVHZ0ZXdBeUhrUlN2TnJfTnpoR2c?oc=5",
+   "source_snippet": "Duplicate of Samsung ~20 trillion KRW acquisition rumor; target share price surged 64%, flagged as potentially Samsung's biggest-ever M&A deal.",
+   "extracted_at": "2026-12-05T12:23:04.583107+00:00",
+   "verify_failed": true,
+   "verify_reason": "Source states ~20 trillion KRW (approximately $15-16B), not $13.7B, and describes this as a rumor with no confirmed status beyond speculation."
   },
   {
    "skip": false,
