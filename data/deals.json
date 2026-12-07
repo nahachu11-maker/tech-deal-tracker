@@ -1,15 +1,31 @@
 {
  "meta": {
-  "last_updated": "2026-12-06T20:00:16.495070+00:00",
+  "last_updated": "2026-12-07T00:32:08.950184+00:00",
   "source": "manual seed · compiled from public reporting Jul 2026 · window Jul 2021 – Jul 2026",
   "schema_version": 1,
   "last_run_stats": {
-   "added": 0,
+   "added": 1,
    "updated": 0,
-   "duplicates": 0
+   "duplicates": 1
   }
  },
  "deals": [
+  {
+   "skip": false,
+   "d": "2026-12-06",
+   "type": "M&A",
+   "name": "Samsung Electronics / U.S. Cooling Firm",
+   "v": null,
+   "val": null,
+   "sector": "Data Center / Cooling",
+   "status": "Pending",
+   "note": "Samsung Electronics is reportedly in early talks to acquire an unnamed U.S. cooling company, signaling a strategic push into data center thermal management. The move aligns with surging demand for cooling infrastructure driven by AI workloads. Deal value and target identity are undisclosed; talks may not result in a transaction.",
+   "advisors": [],
+   "review": true,
+   "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBHWE9tc25ialRhVElfU0s3ZjBJaUdFYVJpV1Z4OVZTcV9IREVrb2pXQ0JxOVJqVldpYnZoZ00ybnRualFfM0VyMnNrU0YtNGdWOXpJY0xvb2Q?oc=5",
+   "source_snippet": "Samsung Electronics is reportedly in talks to acquire a U.S. cooling company, signaling a potential strategic pivot toward data center thermal management.",
+   "extracted_at": "2026-12-07T00:32:02.194711+00:00"
+  },
   {
    "skip": false,
    "d": "2026-12-05",
@@ -13847,16 +13863,6 @@
     "Citigroup"
    ],
    "note": "NYSE: NU. Buffett-backed Brazilian neobank at $41B — briefly worth more than Itaú; the emerging-markets fintech peak.",
-   "review": false
-  },
-  {
-   "d": "2021-12-07",
-   "type": "M&A",
-   "name": "Permira / Mimecast",
-   "v": 5.8,
-   "sector": "Email Security (Take-private)",
-   "status": "Closed",
-   "note": "Early entry in what became the 2022 security take-private wave.",
    "review": false
   }
  ]
