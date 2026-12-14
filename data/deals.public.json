@@ -1,16 +1,34 @@
 {
  "meta": {
-  "last_updated": "2026-12-13T14:01:28.087957+00:00",
+  "last_updated": "2026-12-14T04:54:29.888260+00:00",
   "source": "manual seed · compiled from public reporting Jul 2026 · window Jul 2021 – Jul 2026",
   "schema_version": 1,
   "last_run_stats": {
-   "added": 0,
+   "added": 1,
    "updated": 0,
-   "duplicates": 1
+   "duplicates": 0
   },
   "scrubbed": "fields"
  },
  "deals": [
+  {
+   "skip": false,
+   "d": "2026-12-14",
+   "type": "M&A",
+   "name": "Samsung Harman / ZF Unit",
+   "v": 1.78,
+   "val": null,
+   "sector": "Automotive Technology",
+   "status": "Pending",
+   "note": "Samsung Harman's approximately 2.6 trillion KRW (~$1.78B) acquisition of a ZF business unit faces uncertainty around Chinese regulatory approval, which could push the deal close beyond the year-end 2026 target. The pending SAMR clearance in China represents the primary remaining hurdle. Strategic rationale centers on expanding Harman's automotive technology portfolio with ZF's relevant division.",
+   "advisors": [],
+   "review": true,
+   "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA4NFNZLTB1TzB0aGNhUnNkQmlNU1FlZ3hYVXFWcURGTFpVUXNxR2xFajU4dHJVVHQ3T2pDYVJKTkNZNjcwSUYyTVI1WXFBaFRkNEl0QW5zQ3MtcURkM1FWQkFQd3pPTlBa?oc=5",
+   "source_snippet": "Samsung Harman's ~2.6 trillion KRW acquisition of ZF's unit faces uncertainty over Chinese regulatory approval, potentially delaying deal close beyond year-end.",
+   "extracted_at": "2026-12-14T04:54:13.449324+00:00",
+   "verify_failed": true,
+   "verify_reason": "Deal value is ~2.6 trillion KRW (approximately 2.0 billion USD), not 1.78; currency and conversion mismatch creates material error."
+  },
   {
    "skip": false,
    "d": "2026-12-07",
