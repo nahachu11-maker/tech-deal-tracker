@@ -1,74 +1,210 @@
 {
  "meta": {
-  "last_updated": "2026-12-17T13:55:54.178461+00:00"
+  "last_updated": "2026-12-17T18:47:18.771538+00:00"
  },
  "trends": [
   {
+   "entity": "Broadcom",
+   "today": 10,
+   "avg": 0.46,
+   "score": 20.0,
+   "spiking": true,
+   "spark": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    3,
+    2,
+    10
+   ]
+  },
+  {
    "entity": "SK Hynix",
-   "today": 48,
-   "avg": 3.69,
+   "today": 49,
+   "avg": 2.62,
+   "score": 18.74,
+   "spiking": true,
+   "spark": [
+    0,
+    0,
+    0,
+    1,
+    11,
+    3,
+    19,
+    49
+   ]
+  },
+  {
+   "entity": "Amazon",
+   "today": 14,
+   "avg": 0.77,
+   "score": 18.2,
+   "spiking": true,
+   "spark": [
+    0,
+    0,
+    0,
+    0,
+    4,
+    4,
+    2,
+    14
+   ]
+  },
+  {
+   "entity": "Meta",
+   "today": 25,
+   "avg": 1.54,
+   "score": 16.25,
+   "spiking": true,
+   "spark": [
+    0,
+    0,
+    0,
+    0,
+    4,
+    5,
+    11,
+    25
+   ]
+  },
+  {
+   "entity": "SpaceX",
+   "today": 7,
+   "avg": 0.08,
+   "score": 14.0,
+   "spiking": true,
+   "spark": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    7
+   ]
+  },
+  {
+   "entity": "Samsung",
+   "today": 31,
+   "avg": 2.23,
+   "score": 13.9,
+   "spiking": true,
+   "spark": [
+    0,
+    0,
+    0,
+    1,
+    13,
+    4,
+    11,
+    31
+   ]
+  },
+  {
+   "entity": "Google",
+   "today": 7,
+   "avg": 0.54,
    "score": 13.0,
    "spiking": true,
    "spark": [
     0,
     0,
     0,
-    15,
-    11,
+    1,
     3,
-    19,
-    48
+    0,
+    3,
+    7
    ]
   },
   {
-   "entity": "SpaceX",
+   "entity": "Nvidia",
+   "today": 38,
+   "avg": 3.0,
+   "score": 12.67,
+   "spiking": true,
+   "spark": [
+    0,
+    0,
+    0,
+    0,
+    14,
+    11,
+    14,
+    38
+   ]
+  },
+  {
+   "entity": "Wells Fargo",
    "today": 6,
-   "avg": 0.15,
+   "avg": 0.0,
    "score": 12.0,
    "spiking": true,
    "spark": [
     0,
     0,
     0,
-    1,
     0,
-    1,
+    0,
+    0,
     0,
     6
    ]
   },
   {
-   "entity": "Amazon",
-   "today": 12,
-   "avg": 1.15,
-   "score": 10.4,
+   "entity": "Intel",
+   "today": 6,
+   "avg": 0.23,
+   "score": 12.0,
    "spiking": true,
    "spark": [
     0,
     0,
     0,
-    5,
-    4,
-    4,
+    0,
     2,
-    12
+    0,
+    1,
+    6
    ]
   },
   {
-   "entity": "Broadcom",
-   "today": 7,
-   "avg": 0.69,
-   "score": 10.11,
+   "entity": "AMD",
+   "today": 6,
+   "avg": 0.54,
+   "score": 11.14,
    "spiking": true,
    "spark": [
     0,
     0,
     0,
-    3,
+    0,
     1,
-    3,
-    2,
-    7
+    1,
+    5,
+    6
+   ]
+  },
+  {
+   "entity": "Samsung Electronics",
+   "today": 33,
+   "avg": 3.08,
+   "score": 10.72,
+   "spiking": true,
+   "spark": [
+    0,
+    0,
+    0,
+    0,
+    13,
+    0,
+    27,
+    33
    ]
   },
   {
@@ -89,41 +225,7 @@
    ]
   },
   {
-   "entity": "Samsung",
-   "today": 28,
-   "avg": 2.85,
-   "score": 9.84,
-   "spiking": true,
-   "spark": [
-    0,
-    0,
-    0,
-    9,
-    13,
-    4,
-    11,
-    28
-   ]
-  },
-  {
-   "entity": "Samsung Electronics",
-   "today": 33,
-   "avg": 3.38,
-   "score": 9.75,
-   "spiking": true,
-   "spark": [
-    0,
-    0,
-    0,
-    4,
-    13,
-    0,
-    27,
-    33
-   ]
-  },
-  {
-   "entity": "Meta",
+   "entity": "Micron",
    "today": 17,
    "avg": 1.92,
    "score": 8.84,
@@ -132,45 +234,11 @@
     0,
     0,
     0,
-    5,
-    4,
-    5,
-    11,
+    2,
+    9,
+    1,
+    13,
     17
-   ]
-  },
-  {
-   "entity": "Google",
-   "today": 6,
-   "avg": 0.69,
-   "score": 8.67,
-   "spiking": true,
-   "spark": [
-    0,
-    0,
-    0,
-    3,
-    3,
-    0,
-    3,
-    6
-   ]
-  },
-  {
-   "entity": "Wells Fargo",
-   "today": 4,
-   "avg": 0.0,
-   "score": 8.0,
-   "spiking": true,
-   "spark": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    4
    ]
   },
   {
@@ -208,7 +276,41 @@
    ]
   },
   {
-   "entity": "AMD",
+   "entity": "Anthropic",
+   "today": 28,
+   "avg": 3.54,
+   "score": 7.91,
+   "spiking": true,
+   "spark": [
+    0,
+    0,
+    0,
+    1,
+    12,
+    11,
+    22,
+    28
+   ]
+  },
+  {
+   "entity": "TSMC",
+   "today": 7,
+   "avg": 0.92,
+   "score": 7.58,
+   "spiking": true,
+   "spark": [
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    11,
+    7
+   ]
+  },
+  {
+   "entity": "Qualcomm",
    "today": 4,
    "avg": 0.54,
    "score": 7.43,
@@ -218,176 +320,74 @@
     0,
     0,
     0,
-    1,
-    1,
-    5,
+    0,
+    4,
+    3,
     4
    ]
   },
   {
-   "entity": "Intel",
-   "today": 3,
-   "avg": 0.46,
-   "score": 6.0,
+   "entity": "Microsoft",
+   "today": 20,
+   "avg": 2.77,
+   "score": 7.22,
    "spiking": true,
    "spark": [
     0,
     0,
-    0,
-    3,
-    2,
     0,
     1,
-    3
+    19,
+    8,
+    8,
+    20
    ]
   },
   {
-   "entity": "Naver",
-   "today": 3,
-   "avg": 0.23,
-   "score": 6.0,
+   "entity": "OpenAI",
+   "today": 19,
+   "avg": 2.69,
+   "score": 7.06,
    "spiking": true,
    "spark": [
     0,
     0,
     0,
-    0,
-    0,
-    0,
-    3,
-    3
-   ]
-  },
-  {
-   "entity": "Qualcomm",
-   "today": 3,
-   "avg": 0.54,
-   "score": 5.57,
-   "spiking": true,
-   "spark": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    4,
-    3,
-    3
-   ]
-  },
-  {
-   "entity": "Nvidia",
-   "today": 21,
-   "avg": 3.85,
-   "score": 5.46,
-   "spiking": true,
-   "spark": [
-    0,
-    0,
-    0,
-    11,
-    14,
-    11,
-    14,
-    21
-   ]
-  },
-  {
-   "entity": "TSMC",
-   "today": 5,
-   "avg": 1.08,
-   "score": 4.64,
-   "spiking": true,
-   "spark": [
-    0,
-    0,
-    0,
-    2,
     1,
-    0,
-    11,
-    5
-   ]
-  },
-  {
-   "entity": "Micron",
-   "today": 13,
-   "avg": 2.85,
-   "score": 4.57,
-   "spiking": true,
-   "spark": [
-    0,
-    0,
-    0,
-    14,
-    9,
-    1,
-    13,
-    13
-   ]
-  },
-  {
-   "entity": "Anthropic",
-   "today": 18,
-   "avg": 4.15,
-   "score": 4.33,
-   "spiking": true,
-   "spark": [
-    0,
-    0,
-    0,
-    9,
+    10,
     12,
-    11,
-    22,
-    18
+    12,
+    19
    ]
   },
   {
-   "entity": "Palantir",
-   "today": 3,
-   "avg": 0.69,
-   "score": 4.33,
+   "entity": "CoreWeave",
+   "today": 7,
+   "avg": 1.08,
+   "score": 6.5,
    "spiking": true,
    "spark": [
     0,
     0,
     0,
     0,
+    8,
     1,
-    3,
     5,
-    3
-   ]
-  },
-  {
-   "entity": "Kakao",
-   "today": 3,
-   "avg": 0.69,
-   "score": 4.33,
-   "spiking": true,
-   "spark": [
-    0,
-    0,
-    0,
-    0,
-    2,
-    0,
-    7,
-    3
+    7
    ]
   },
   {
    "entity": "Alphabet",
    "today": 4,
-   "avg": 1.08,
-   "score": 3.71,
+   "avg": 0.62,
+   "score": 6.5,
    "spiking": true,
    "spark": [
     0,
     0,
     0,
-    6,
+    0,
     3,
     1,
     4,
@@ -395,37 +395,37 @@
    ]
   },
   {
-   "entity": "OpenAI",
-   "today": 13,
-   "avg": 3.62,
-   "score": 3.6,
+   "entity": "SanDisk",
+   "today": 3,
+   "avg": 0.08,
+   "score": 6.0,
    "spiking": true,
    "spark": [
     0,
     0,
     0,
-    13,
-    10,
-    12,
-    12,
-    13
+    0,
+    1,
+    0,
+    0,
+    3
    ]
   },
   {
-   "entity": "Microsoft",
-   "today": 11,
-   "avg": 3.15,
-   "score": 3.49,
+   "entity": "Cellebrite",
+   "today": 3,
+   "avg": 0.0,
+   "score": 6.0,
    "spiking": true,
    "spark": [
     0,
     0,
     0,
-    6,
-    19,
-    8,
-    8,
-    11
+    0,
+    0,
+    0,
+    0,
+    3
    ]
   }
  ]
