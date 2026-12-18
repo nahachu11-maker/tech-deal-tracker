@@ -1,16 +1,34 @@
 {
  "meta": {
-  "last_updated": "2026-12-18T12:11:17.610129+00:00",
+  "last_updated": "2026-12-18T14:32:49.860316+00:00",
   "source": "manual seed · compiled from public reporting Jul 2026 · window Jul 2021 – Jul 2026",
   "schema_version": 1,
   "last_run_stats": {
-   "added": 0,
+   "added": 1,
    "updated": 0,
    "duplicates": 1
   },
   "scrubbed": "fields"
  },
  "deals": [
+  {
+   "skip": false,
+   "d": "2026-12-18",
+   "type": "M&A",
+   "name": "Apple / Micron",
+   "v": 8.5,
+   "val": null,
+   "sector": "Semiconductors",
+   "status": "Pending",
+   "note": "Apple is reportedly acquiring Micron assets or entering a deal valued at $8.5B to develop in-house 5G modem chips, directly threatening Qualcomm's modem supply relationship with Apple. The strategic rationale is vertical integration into baseband silicon, reducing Apple's dependence on third-party modem suppliers. Deal structure and closing conditions were not detailed in the source.",
+   "advisors": [],
+   "review": true,
+   "source_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMUFjRG9TNzlwM1RzVW9ScjlxelJSbzZXWGFZRnR0NW4zcU5nNEtYejdfd3lISHN6WHA3RVFNd04xS2FJaU53MC1MT2RkbFE3eFlta0JHWllVOTdRbXR0QjBZcC02TVAzSGJMMjdhWU5Yek5feG5EWHVPcGpBc0dJWVhCS2ZGUEFER2lzd01VUFNXUzN3Z3dHR0JjZ2d2WXI3U1N4TTlvNkllaVlC?oc=5",
+   "source_snippet": "Apple's reported $8.5B deal with Micron for in-house 5G modem chips threatens Qualcomm's lucrative modem supply relationship with Apple.",
+   "extracted_at": "2026-12-18T14:32:45.912949+00:00",
+   "verify_failed": true,
+   "verify_reason": "The source describes a supply/manufacturing deal for 5G modem chips, not an M&A transaction; the deal type should not be classified as M&A."
+  },
   {
    "skip": false,
    "d": "2026-12-17",
