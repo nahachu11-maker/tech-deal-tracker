@@ -1,16 +1,34 @@
 {
  "meta": {
-  "last_updated": "2026-12-20T21:13:47.390639+00:00",
+  "last_updated": "2026-12-20T22:39:23.864643+00:00",
   "source": "manual seed · compiled from public reporting Jul 2026 · window Jul 2021 – Jul 2026",
   "schema_version": 1,
   "last_run_stats": {
-   "added": 0,
+   "added": 1,
    "updated": 0,
    "duplicates": 0
   },
   "scrubbed": "fields"
  },
  "deals": [
+  {
+   "skip": false,
+   "d": "2026-12-20",
+   "type": "M&A",
+   "name": "AppLovin / Criteo",
+   "v": 1.5,
+   "val": null,
+   "sector": "Ad Tech",
+   "status": "Pending",
+   "note": "AppLovin is reportedly acquiring Criteo for approximately $1.5B, expanding its programmatic advertising and retargeting capabilities. The deal would significantly broaden AppLovin's ad-tech footprint beyond mobile gaming into open-web and retail media. If completed, the combined entity would position AppLovin as a more credible scaled rival to Google and Meta in the digital advertising ecosystem.",
+   "advisors": [],
+   "review": true,
+   "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZUFZa0NkWFQtQ2xybmtUanhaSmVkSnE0R1YxeHc0dGlaR3VGMVpGYkxSYzd6NWZRaHlkNjNkQ0h5ZHk3MWpaNUNTeXJvSHIxeVd2aFRNM1Fub29ndzBsQlo3NG1JNFRoejNBcndBNl81TVNGemhRZ3hsZkhrMnJMSjRmRkhmdU1pMWhBd0RZLV80VGl0YVNiZFl0MS0?oc=5",
+   "source_snippet": "AppLovin's reported $1.5B acquisition of Criteo would expand its ad-tech footprint and position it as a larger rival to Google and Meta.",
+   "extracted_at": "2026-12-20T22:39:18.329716+00:00",
+   "verify_failed": true,
+   "verify_reason": "Source says 'reported $1.5B acquisition' (past tense, suggesting closed or announced), but extracted record shows status as 'Pending' with a future date of 2026-12-20."
+  },
   {
    "skip": false,
    "d": "2026-12-18",
