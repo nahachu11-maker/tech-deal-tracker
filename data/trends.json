@@ -1,8 +1,25 @@
 {
  "meta": {
-  "last_updated": "2026-12-21T01:44:44.875845+00:00"
+  "last_updated": "2026-12-21T08:09:00.311439+00:00"
  },
  "trends": [
+  {
+   "entity": "Samsung Electronics",
+   "today": 48,
+   "avg": 3.15,
+   "score": 15.22,
+   "spiking": true,
+   "spark": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    9,
+    32,
+    48
+   ]
+  },
   {
    "entity": "NH Investment & Securities",
    "today": 4,
@@ -18,6 +35,23 @@
     0,
     0,
     4
+   ]
+  },
+  {
+   "entity": "SK Hynix",
+   "today": 33,
+   "avg": 4.38,
+   "score": 7.53,
+   "spiking": true,
+   "spark": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    21,
+    36,
+    33
    ]
   },
   {
@@ -38,10 +72,10 @@
    ]
   },
   {
-   "entity": "Samsung Electronics",
-   "today": 16,
-   "avg": 3.92,
-   "score": 4.08,
+   "entity": "Microsoft",
+   "today": 8,
+   "avg": 3.0,
+   "score": 2.67,
    "spiking": true,
    "spark": [
     0,
@@ -49,9 +83,94 @@
     0,
     0,
     0,
-    19,
-    32,
-    16
+    14,
+    25,
+    8
+   ]
+  },
+  {
+   "entity": "Apple",
+   "today": 4,
+   "avg": 1.69,
+   "score": 2.36,
+   "spiking": true,
+   "spark": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    11,
+    11,
+    4
+   ]
+  },
+  {
+   "entity": "Kakao",
+   "today": 2,
+   "avg": 0.23,
+   "score": 4.0,
+   "spiking": false,
+   "spark": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    0,
+    2
+   ]
+  },
+  {
+   "entity": "SK Networks",
+   "today": 2,
+   "avg": 0.0,
+   "score": 4.0,
+   "spiking": false,
+   "spark": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "entity": "Mirae Asset",
+   "today": 2,
+   "avg": 0.0,
+   "score": 4.0,
+   "spiking": false,
+   "spark": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2
+   ]
+  },
+  {
+   "entity": "Hyundai",
+   "today": 2,
+   "avg": 0.0,
+   "score": 4.0,
+   "spiking": false,
+   "spark": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2
    ]
   },
   {
@@ -89,10 +208,10 @@
    ]
   },
   {
-   "entity": "POSCO Future M",
-   "today": 1,
-   "avg": 0.0,
-   "score": 2.0,
+   "entity": "TSMC",
+   "today": 2,
+   "avg": 0.85,
+   "score": 2.36,
    "spiking": false,
    "spark": [
     0,
@@ -100,47 +219,13 @@
     0,
     0,
     0,
-    0,
-    0,
-    1
+    5,
+    6,
+    2
    ]
   },
   {
-   "entity": "Kioxia",
-   "today": 1,
-   "avg": 0.0,
-   "score": 2.0,
-   "spiking": false,
-   "spark": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1
-   ]
-  },
-  {
-   "entity": "Alibaba",
-   "today": 1,
-   "avg": 0.0,
-   "score": 2.0,
-   "spiking": false,
-   "spark": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1
-   ]
-  },
-  {
-   "entity": "ByteDance",
+   "entity": "JPMorgan",
    "today": 1,
    "avg": 0.08,
    "score": 2.0,
@@ -157,7 +242,7 @@
    ]
   },
   {
-   "entity": "Tencent",
+   "entity": "Desay SV",
    "today": 1,
    "avg": 0.0,
    "score": 2.0,
@@ -174,7 +259,7 @@
    ]
   },
   {
-   "entity": "Hyundai Motor",
+   "entity": "Alibaba Cloud",
    "today": 1,
    "avg": 0.0,
    "score": 2.0,
@@ -191,7 +276,7 @@
    ]
   },
   {
-   "entity": "XTX Technology",
+   "entity": "Wise Music Group",
    "today": 1,
    "avg": 0.0,
    "score": 2.0,
@@ -208,24 +293,7 @@
    ]
   },
   {
-   "entity": "Kakao",
-   "today": 1,
-   "avg": 0.38,
-   "score": 2.0,
-   "spiking": false,
-   "spark": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    5,
-    0,
-    1
-   ]
-  },
-  {
-   "entity": "DI동일",
+   "entity": "Suno",
    "today": 1,
    "avg": 0.0,
    "score": 2.0,
@@ -242,7 +310,41 @@
    ]
   },
   {
-   "entity": "Pernod Ricard",
+   "entity": "Ericsson",
+   "today": 1,
+   "avg": 0.08,
+   "score": 2.0,
+   "spiking": false,
+   "spark": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1
+   ]
+  },
+  {
+   "entity": "Samsung SDI",
+   "today": 1,
+   "avg": 0.08,
+   "score": 2.0,
+   "spiking": false,
+   "spark": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1
+   ]
+  },
+  {
+   "entity": "SK Telecom",
    "today": 1,
    "avg": 0.0,
    "score": 2.0,
@@ -259,7 +361,7 @@
    ]
   },
   {
-   "entity": "달파",
+   "entity": "Unitest",
    "today": 1,
    "avg": 0.0,
    "score": 2.0,
@@ -276,44 +378,10 @@
    ]
   },
   {
-   "entity": "SK Hynix",
-   "today": 9,
-   "avg": 5.31,
-   "score": 1.7,
-   "spiking": false,
-   "spark": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    33,
-    36,
-    9
-   ]
-  },
-  {
-   "entity": "Alphabet",
-   "today": 2,
-   "avg": 1.54,
-   "score": 1.3,
-   "spiking": false,
-   "spark": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    5,
-    15,
-    2
-   ]
-  },
-  {
-   "entity": "TSMC",
+   "entity": "Daiwa",
    "today": 1,
-   "avg": 1.08,
-   "score": 0.93,
+   "avg": 0.0,
+   "score": 2.0,
    "spiking": false,
    "spark": [
     0,
@@ -321,84 +389,16 @@
     0,
     0,
     0,
-    8,
-    6,
+    0,
+    0,
     1
    ]
   },
   {
-   "entity": "Nvidia",
-   "today": 7,
-   "avg": 7.92,
-   "score": 0.88,
-   "spiking": false,
-   "spark": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    49,
-    54,
-    7
-   ]
-  },
-  {
-   "entity": "Anthropic",
-   "today": 5,
-   "avg": 6.08,
-   "score": 0.82,
-   "spiking": false,
-   "spark": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    45,
-    34,
-    5
-   ]
-  },
-  {
-   "entity": "Amazon",
-   "today": 2,
-   "avg": 3.08,
-   "score": 0.65,
-   "spiking": false,
-   "spark": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    24,
-    16,
-    2
-   ]
-  },
-  {
-   "entity": "OpenAI",
-   "today": 3,
-   "avg": 5.31,
-   "score": 0.57,
-   "spiking": false,
-   "spark": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    29,
-    40,
-    3
-   ]
-  },
-  {
-   "entity": "Samsung",
+   "entity": "Nazara Technologies",
    "today": 1,
-   "avg": 2.23,
-   "score": 0.45,
+   "avg": 0.0,
+   "score": 2.0,
    "spiking": false,
    "spark": [
     0,
@@ -406,16 +406,16 @@
     0,
     0,
     0,
-    22,
-    7,
+    0,
+    0,
     1
    ]
   },
   {
-   "entity": "Micron",
-   "today": 2,
-   "avg": 5.0,
-   "score": 0.4,
+   "entity": "SoftBank",
+   "today": 1,
+   "avg": 0.0,
+   "score": 2.0,
    "spiking": false,
    "spark": [
     0,
@@ -423,9 +423,9 @@
     0,
     0,
     0,
-    33,
-    32,
-    2
+    0,
+    0,
+    1
    ]
   }
  ]
