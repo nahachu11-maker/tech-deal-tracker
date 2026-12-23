@@ -1,12 +1,12 @@
 {
  "meta": {
-  "last_updated": "2026-12-23T06:48:43.486162+00:00",
+  "last_updated": "2026-12-23T13:18:34.028092+00:00",
   "source": "manual seed · compiled from public reporting Jul 2026 · window Jul 2021 – Jul 2026",
   "schema_version": 1,
   "last_run_stats": {
-   "added": 2,
+   "added": 1,
    "updated": 0,
-   "duplicates": 1
+   "duplicates": 0
   },
   "scrubbed": "fields"
  },
@@ -44,6 +44,22 @@
    "extracted_at": "2026-12-23T06:48:39.961356+00:00",
    "verify_failed": true,
    "verify_reason": "Deal value should reflect the reported KRW 19 trillion in acquisitions, not KRW 16.3 trillion or USD 16.3B equivalent."
+  },
+  {
+   "skip": false,
+   "d": "2026-12-23",
+   "type": "IPO",
+   "name": "Forest One Network Enterprise Sdn. Bhd.",
+   "v": null,
+   "val": null,
+   "sector": "IT Services / Software",
+   "status": "Filed",
+   "note": "Forest One Network Enterprise Sdn. Bhd., a Malaysia-based IT services company (SIC 7370), filed an F-1 registration statement with the SEC on 2026-12-23, indicating plans for a U.S. IPO. Deal size and valuation have not been disclosed in the filing snippet. The F-1 structure suggests a foreign private issuer seeking a U.S. listing.",
+   "advisors": [],
+   "review": true,
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2110730/000153949726003407",
+   "source_snippet": "",
+   "extracted_at": "2026-12-23T13:18:31.577919+00:00"
   },
   {
    "skip": false,
