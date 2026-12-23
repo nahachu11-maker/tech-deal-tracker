@@ -1,16 +1,50 @@
 {
  "meta": {
-  "last_updated": "2026-12-23T05:13:34.429240+00:00",
+  "last_updated": "2026-12-23T06:48:43.486162+00:00",
   "source": "manual seed · compiled from public reporting Jul 2026 · window Jul 2021 – Jul 2026",
   "schema_version": 1,
   "last_run_stats": {
-   "added": 0,
+   "added": 2,
    "updated": 0,
-   "duplicates": 0
+   "duplicates": 1
   },
   "scrubbed": "fields"
  },
  "deals": [
+  {
+   "skip": false,
+   "d": "2026-12-23",
+   "type": "M&A",
+   "name": "Kakao Entertainment / Piccoma",
+   "v": null,
+   "val": null,
+   "sector": "Digital Content / Webtoon",
+   "status": "Pending",
+   "note": "Kakao Entertainment is spinning off its story division via a physical split (mul-jeok bunhal) and simultaneously acquiring Piccoma, its Japan-based webtoon platform subsidiary, as part of a broader corporate restructuring. The deal consolidates Kakao's digital content assets under a reorganized structure. Deal value is undisclosed.",
+   "advisors": [],
+   "review": true,
+   "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBfT3hSMmphbTJ6SjhwdjBjMmtvSUJIanhoRHpaSS1fcndibjdTWkxWeFpEYWZQQTYyNUpYT2h6aG5uRlF2alloS1NLVmdTQXMyLW1HWHVSYldVQ2xZWm00TnNIcDc0TEJfWWZrQjYyMzI1Q0ll?oc=5",
+   "source_snippet": "Kakao Entertainment is spinning off its story division via physical split and acquiring Piccoma, a notable M&A restructuring in Korean digital content.",
+   "extracted_at": "2026-12-23T06:48:23.549036+00:00"
+  },
+  {
+   "skip": false,
+   "d": "2026-12-23",
+   "type": "M&A",
+   "name": "Samsung / LG (data-center cooling targets)",
+   "v": 16.3,
+   "val": null,
+   "sector": "Data Center Cooling / Electronics",
+   "status": "Pending",
+   "note": "Samsung and LG collectively deployed approximately KRW 19 trillion (~USD 14-16B) in acquisitions pivoting from consumer finished goods into data-center cooling infrastructure. The KRW 3 trillion in contracts signals additional downstream commitment. Specific target names are not disclosed in the snippet, limiting deal-level precision.",
+   "advisors": [],
+   "review": true,
+   "source_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNR1k1em5xV2tqY0VPaE9zYVQ3REZIME91X0tCLS15ZV9UWDQ5T0NZNUFkNm84ZE8xb1BHQlpXaEJncnotZ3BMODAyczlMYUVjeU5DYjhpN1JxQmlJQ2M4THlWUnYzSnVYME1wdFYweTNTRkFnUWRCUTA2TnhQVVJnMkxaRQ?oc=5",
+   "source_snippet": "Samsung and LG are reported to have pivoted from finished goods to data-center cooling, with a combined KRW 19 trillion in acquisitions and KRW 3 trillion in contracts, representing a major strategic and capital deployment shift.",
+   "extracted_at": "2026-12-23T06:48:39.961356+00:00",
+   "verify_failed": true,
+   "verify_reason": "Deal value should reflect the reported KRW 19 trillion in acquisitions, not KRW 16.3 trillion or USD 16.3B equivalent."
+  },
   {
    "skip": false,
    "d": "2026-12-22",
