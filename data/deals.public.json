@@ -1,16 +1,34 @@
 {
  "meta": {
-  "last_updated": "2026-12-24T05:19:58.168487+00:00",
+  "last_updated": "2026-12-24T06:56:53.906495+00:00",
   "source": "manual seed · compiled from public reporting Jul 2026 · window Jul 2021 – Jul 2026",
   "schema_version": 1,
   "last_run_stats": {
-   "added": 0,
+   "added": 1,
    "updated": 0,
-   "duplicates": 1
+   "duplicates": 0
   },
   "scrubbed": "fields"
  },
  "deals": [
+  {
+   "skip": false,
+   "d": "2026-12-24",
+   "type": "M&A",
+   "name": "Palo Alto Networks / Tala Security",
+   "v": 0.55,
+   "val": null,
+   "sector": "Cybersecurity",
+   "status": "Pending",
+   "note": "Palo Alto Networks is acquiring AI security firm Tala Security for an estimated $550M, expanding its AI-native security portfolio. The deal broadens Palo Alto's platformization strategy by adding AI-focused security capabilities. No definitive close has been confirmed per the source.",
+   "advisors": [],
+   "review": true,
+   "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9jREVxUEZLdFRFV3F1WUhoTEJ0cjI1YmdHSGtvS3BndFNhYjVSQjVxajJVbEJqT01DbTFxNnN2czVDQ0FJUXJiQmVmelFsSjh5RDhpUmZIOFE1bVE0LXN6N01LYWo?oc=5",
+   "source_snippet": "Palo Alto Networks is acquiring AI security firm Tala Security for an estimated $550M, expanding its AI-native security portfolio.",
+   "extracted_at": "2026-12-24T06:56:49.281272+00:00",
+   "verify_failed": true,
+   "verify_reason": "Deal value should be 550 (in millions) not 0.55, and status should be 'Closed' or unknown rather than 'Pending' since source describes an acquisition as already happening."
+  },
   {
    "skip": false,
    "d": "2026-12-23",
