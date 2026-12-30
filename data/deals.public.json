@@ -1,16 +1,34 @@
 {
  "meta": {
-  "last_updated": "2026-12-29T23:13:57.961527+00:00",
+  "last_updated": "2026-12-30T00:55:12.136160+00:00",
   "source": "manual seed · compiled from public reporting Jul 2026 · window Jul 2021 – Jul 2026",
   "schema_version": 1,
   "last_run_stats": {
-   "added": 0,
+   "added": 1,
    "updated": 0,
-   "duplicates": 1
+   "duplicates": 0
   },
   "scrubbed": "fields"
  },
  "deals": [
+  {
+   "skip": false,
+   "d": "2026-12-30",
+   "type": "M&A",
+   "name": "Naver / Delivers",
+   "v": null,
+   "val": null,
+   "sector": "Logistics Tech / AI & Robotics",
+   "status": "Pending",
+   "note": "Naver is acquiring Delivers (딜리버스), a Korean logistics-technology firm, to enhance its delivery capabilities through AI and robotics integration. The deal represents Naver's strategic push into logistics automation, leveraging its existing AI and technology platform. Deal value was not disclosed in the announcement.",
+   "advisors": [],
+   "review": true,
+   "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBwYzJfSXpSWmdMT09VLTJZTE83ZXB0NmRyVjVXMndNUzUyd29BdlpZaEF0ZnRLT0x0TnIyTVJ1V2I0NkhQODAyQmdwcUhtckt4cGE5THBjTk5qbnlDeTBULTU4X1lSY1Fi?oc=5",
+   "source_snippet": "Naver acquires logistics-tech firm Delivers to strengthen AI- and robotics-driven delivery capabilities, marking an M&A move into the logistics sector.",
+   "extracted_at": "2026-12-30T00:55:09.179496+00:00",
+   "verify_failed": true,
+   "verify_reason": "Status should be 'Closed' not 'Pending' as the source states Naver 'acquires' (past tense), indicating a completed transaction."
+  },
   {
    "skip": false,
    "d": "2026-12-28",
