@@ -1,12 +1,12 @@
 {
  "meta": {
-  "last_updated": "2026-12-31T14:01:29.501644+00:00",
+  "last_updated": "2026-12-31T17:39:34.789388+00:00",
   "source": "manual seed · compiled from public reporting Jul 2026 · window Jul 2021 – Jul 2026",
   "schema_version": 1,
   "last_run_stats": {
-   "added": 0,
+   "added": 1,
    "updated": 0,
-   "duplicates": 0
+   "duplicates": 2
   },
   "scrubbed": "fields"
  },
@@ -46,6 +46,22 @@
    "extracted_at": "2026-12-31T02:05:05.176561+00:00",
    "verify_failed": true,
    "verify_reason": "The source describes a custom chip supply deal, not an M&A transaction; type should be 'Other' or similar, not 'M&A'"
+  },
+  {
+   "skip": false,
+   "d": "2026-12-31",
+   "type": "M&A",
+   "name": "Samsung SDI / Stellantis Battery JV",
+   "v": null,
+   "val": null,
+   "sector": "Battery / Energy Storage",
+   "status": "Pending",
+   "note": "Samsung SDI is acquiring Stellantis's full stake in their battery manufacturing joint venture, taking 100% ownership of the entity. The move is strategically aimed at expanding Samsung SDI's US energy storage system (ESS) and battery production footprint. Deal value was not disclosed in the source.",
+   "advisors": [],
+   "review": true,
+   "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TeEt1TGNEWlJhLUJoTTFjcWhERjdMcXd0N0REOHUtWG1OOWt0TWIyanhMUlR2aXVxTXFDNEJ1TlgwVkQ3UGk3LVNJU3BJdkhYbHZ0UjZHdkhsc1F6WmpJQ0tFQWh3VkVDOFBGS2lGWWE5OUpFNlE?oc=5",
+   "source_snippet": "Samsung SDI acquires Stellantis's full stake in their battery joint venture to expand US ESS and battery production capacity.",
+   "extracted_at": "2026-12-31T17:39:26.437017+00:00"
   },
   {
    "skip": false,
