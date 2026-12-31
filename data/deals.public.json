@@ -1,16 +1,52 @@
 {
  "meta": {
-  "last_updated": "2026-12-30T23:23:22.104853+00:00",
+  "last_updated": "2026-12-31T02:05:35.274540+00:00",
   "source": "manual seed · compiled from public reporting Jul 2026 · window Jul 2021 – Jul 2026",
   "schema_version": 1,
   "last_run_stats": {
-   "added": 0,
+   "added": 2,
    "updated": 0,
-   "duplicates": 0
+   "duplicates": 5
   },
   "scrubbed": "fields"
  },
  "deals": [
+  {
+   "skip": false,
+   "d": "2026-12-31",
+   "type": "M&A",
+   "name": "Samsung SDI / StarPlus Energy",
+   "v": 0.69,
+   "val": null,
+   "sector": "Battery / Energy Storage",
+   "status": "Pending",
+   "note": "Samsung SDI is acquiring the remaining 49% stake in StarPlus Energy, a US battery joint venture, for approximately 1 trillion KRW (~$0.69B), to gain sole operational control. The facility will be converted from EV battery to energy storage system (ESS) production, marking a strategic pivot toward the growing grid-storage market. Deal structure involves a minority stake purchase that converts a JV into a wholly-owned operation.",
+   "advisors": [],
+   "review": true,
+   "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8wYVEzWUtDeWtNNDR0ZGtKR2hrRnBiTjRQLWI3NVJiYklVUUFMbWdWN0NMOGZndGFyalkxRHZvSUVLSHVaNWNtNS1RNDZEOXhFSVF3NkhaUURiZFdic21SdVdPOFE1YThLclBPci11TE9zNE0xaV9QcTR6WQ?oc=5",
+   "source_snippet": "Samsung SDI is acquiring a 49% stake in the StarPlus Energy US battery joint venture (reported at ~1 trillion KRW) to operate it solely, converting the facility to ESS production — a notable minority stake acquisition and strategic pivot.",
+   "extracted_at": "2026-12-31T02:04:57.641904+00:00",
+   "verify_failed": true,
+   "verify_reason": "Deal value is approximately 1 trillion KRW (~$0.69B USD), not null; value should be populated as ~1.0 (trillion KRW) or ~0.69 (USD equivalent)"
+  },
+  {
+   "skip": false,
+   "d": "2026-12-31",
+   "type": "M&A",
+   "name": "Oracle / Broadcom",
+   "v": 15.7,
+   "val": null,
+   "sector": "AI Infrastructure / Semiconductors",
+   "status": "Pending",
+   "note": "Oracle reportedly agreed to a $15.7B deal with Broadcom for custom AI chips codenamed 'Jalapeño,' structured as a large-scale procurement/supply-chain arrangement with significant capital implications. OpenAI is said to be a potential end-user, renting the chips back from Oracle, suggesting a vertically integrated AI infrastructure play. Deal structure and definitive agreement status remain unconfirmed per reporting.",
+   "advisors": [],
+   "review": true,
+   "source_url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOYWRfX013Wl8zMTBhUlZMZXBocG5JQUY4Wld0SDJDQUZRWEsxYWplamxsWlZaNVB2Q1l5X25MYUlPQjNKRGVKZmJnQ09DRElMWnE5UllYRmVQUDVaQ1VSZlBYa3hMYm9ScVNLX3QyVjlscVpid1BkZEtjZTI3bWlWVEdfbVYya0RzZk41NWhXdUVxZk4tZ2lWRXlFZnFtQl8wTk9NS1E3TlNEanl3bWNmdE95VXotaVhUeVRRcGl1dy1tWV9fTnR6Z2w1cUNITEFyRWhyWXkwMnpyMWJhX0oxTndyX1BJZUN4bVdtWHoyMVdZTjZMMEHSAfsBQVVfeXFMUGF0LTA2eHViVUVKVl9EcjNpMmtTMmhTSDdXSTBoWjRLVTBVcUVmdUdCWUVRTUg1eHRQdExydmJqM2tSRDRkS3B2X2hNcDlra1M1cGRpeE1oNFdJRERNQUdXd3I2NTZ5VHljc2FsZVdyZHB6TXFjSUd0V0dvdFBMZkpfVHYxOU5jWjloYnE3T2Vualp2NG5KMDZnMmhEa3FyUm96RmRxS1NpRW51b0NFTGpNM3RsSTZ4TTRrMzVkbE03MFEya1MtbVl5V1hOdUczaFFZek9ZMjVBMElDU2daaVVkYmZ0cHMtMC04N2Vrak03WjRFRGZJc2lMQm8?oc=5",
+   "source_snippet": "Oracle reportedly struck a $15.7 billion deal with Broadcom for custom AI chips (Jalapeño), which OpenAI may then rent back — a major AI infrastructure supply-chain arrangement with significant capital implications.",
+   "extracted_at": "2026-12-31T02:05:05.176561+00:00",
+   "verify_failed": true,
+   "verify_reason": "The source describes a custom chip supply deal, not an M&A transaction; type should be 'Other' or similar, not 'M&A'"
+  },
   {
    "skip": false,
    "d": "2026-12-30",
